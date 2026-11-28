@@ -18,7 +18,7 @@ You're in a lab where red virus goo is slowly taking over the walls. You have 60
 ## How to Play
 
 1. Scan 5 RFID cards to set up your ingredients.
-2. Tap a card to start the game.
+2. Tap any card to start the game.
 3. Follow the prompts to scan the correct ingredients.
 4. Each ingredient needs a random number of scans.
 5. Finish all 5 ingredients before the timer runs out!
@@ -34,16 +34,21 @@ Correct scans push the goo back by 1 second. Wrong scans make it jump forward by
 
 The NFC Unit connects to the Cardputer through the Grove port.
 
+## Demo
+
+[Watch the game in action on YouTube](https://youtu.be/55UnBIsQV9c)
+
 ## Installation
 
 Download the latest firmware from the [Releases](../../releases) page.
 
 1. Download the merged `.bin` firmware file.
 2. Connect your Cardputer ADV to your computer with USB-C.
-3. Open [ESP Web Tools](https://esptool.spacehuhn.com/).
-4. Select the ESP32-S3 device and connect to your Cardputer.
-5. Choose the downloaded firmware file and flash it at address `0x0`.
-6. Restart your Cardputer and play!
+3. Open [ESP Web Tools](https://esptool.spacehu hn.com/).
+4. Click Connect and select your Cardputer's serial port.
+5. Choose the downloaded firmware file and set its flash address to `0x0`.
+6. Click Program and wait for it to finish.
+7. Restart your Cardputer and play!
 
 ## Source Code
 
